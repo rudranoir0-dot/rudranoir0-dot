@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="RudraNoir — Defensive Cybersecurity, Detection Engineering, and AI Systems">
+  <defs>
+    <linearGradient id="voidBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05070E" />
+      <stop offset="48%" stop-color="#0C1124" />
+      <stop offset="100%" stop-color="#060913" />
+    </linearGradient>
+
+    <radialGradient id="havocGlow" cx="78%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#4C1D95" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="22%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#05070E" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6C27A" stop-opacity="0" />
+      <stop offset="22%" stop-color="#E6C27A" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#FFF0C2" stop-opacity="1" />
+      <stop offset="78%" stop-color="#E6C27A" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#E6C27A" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4DE8F4" stop-opacity="0" />
+      <stop offset="30%" stop-color="#4DE8F4" stop-opacity="0.75" />
+      <stop offset="70%" stop-color="#9D7BFF" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#9D7BFF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="waveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6C27A" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E6C27A" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#E6C27A" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="hudGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Void & Atmospheric Glows -->
+  <rect width="1200" height="300" rx="14" fill="url(#voidBg)" />
+  <rect width="1200" height="300" rx="14" fill="url(#hudGrid)" />
+  <rect width="1200" height="300" rx="14" fill="url(#havocGlow)" />
+  <rect width="1200" height="300" rx="14" fill="url(#cyanGlow)" />
+
+  <!-- Outer Precision Border -->
+  <rect x="12" y="12" width="1176" height="276" rx="10" fill="none" stroke="#E6C27A" stroke-opacity="0.24" stroke-width="1" />
+
+  <!-- WuWa Architectural Corner Brackets -->
+  <g stroke="#E6C27A" stroke-width="2" fill="none" stroke-opacity="0.9">
+    <path d="M 24 46 L 24 24 L 46 24" />
+    <path d="M 1154 24 L 1176 24 L 1176 46" />
+    <path d="M 24 254 L 24 276 L 46 276" />
+    <path d="M 1154 276 L 1176 276 L 1176 254" />
+  </g>
+
+  <!-- Subtle Resonance Rings (Left & Right) -->
+  <g fill="none" stroke="#E6C27A" stroke-opacity="0.12">
+    <circle cx="155" cy="150" r="88" stroke-dasharray="4 6" />
+    <circle cx="155" cy="150" r="62" stroke="#4DE8F4" stroke-opacity="0.16" />
+    <circle cx="1045" cy="150" r="88" stroke-dasharray="4 6" />
+    <circle cx="1045" cy="150" r="62" stroke="#9D7BFF" stroke-opacity="0.18" />
+  </g>
+
+  <!-- Tacet / Resonance Soundwaves -->
+  <path d="M 40 218 C 180 176, 260 256, 400 216 C 540 176, 660 254, 800 214 C 940 174, 1040 248, 1160 214"
+        fill="none" stroke="url(#waveCyan)" stroke-width="2.2" filter="url(#softGlow)" />
+  <path d="M 40 226 C 170 252, 290 184, 440 224 C 580 260, 700 188, 860 224 C 980 252, 1080 198, 1160 222"
+        fill="none" stroke="url(#waveGold)" stroke-width="1.2" />
+
+  <!-- Top Telemetry Bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">
+    <text x="58" y="46" fill="#E6C27A" opacity="0.9">◈ RESONATOR DOSSIER // BLACK SHORES SEC</text>
+    <text x="1142" y="46" text-anchor="end" fill="#4DE8F4" opacity="0.88">ATTRIBUTE: HAVOC · BLUE TEAM [ONLINE]</text>
+  </g>
+
+  <!-- Top Center 4-Point Resonance Star Emblem -->
+  <g transform="translate(600, 68)" filter="url(#softGlow)">
+    <path d="M 0 -13 L 3.2 -3.2 L 13 0 L 3.2 3.2 L 0 13 L -3.2 3.2 L -13 0 L -3.2 -3.2 Z" fill="#E6C27A" />
+    <circle cx="0" cy="0" r="2.2" fill="#FFF8E1" />
+    <line x1="-120" y1="0" x2="-22" y2="0" stroke="url(#goldLine)" stroke-width="1" />
+    <line x1="22" y1="0" x2="120" y2="0" stroke="url(#goldLine)" stroke-width="1" />
+    <polygon points="-28,0 -24,-3 -20,0 -24,3" fill="#4DE8F4" />
+    <polygon points="20,0 24,-3 28,0 24,3" fill="#9D7BFF" />
+  </g>
+
+  <!-- Main Title -->
+  <text x="600" y="136" text-anchor="middle"
+        font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+        font-size="54" font-weight="800" letter-spacing="12" fill="#F4F7FF" filter="url(#softGlow)">
+    RUDRANOIR
+  </text>
+
+  <!-- Gilded Accent Divider -->
+  <line x1="270" y1="156" x2="930" y2="156" stroke="url(#goldLine)" stroke-width="1.4" />
+
+  <!-- Subtitle -->
+  <text x="600" y="182" text-anchor="middle"
+        font-family="Segoe UI, Inter, -apple-system, sans-serif"
+        font-size="14.5" font-weight="600" letter-spacing="4" fill="#E6C27A">
+    DEFENSIVE CYBERSECURITY  ❖  DETECTION ENGINEERING  ❖  AI SYSTEMS
+  </text>
+
+  <!-- Bottom Telemetry Strip -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8" fill="#9FB3CC">
+    <text x="600" y="264" text-anchor="middle">
+      SOC TRIAGE  ·  EMAIL &amp; PCAP FORENSICS  ·  THREAT INTEL  ·  MULTI-PROTOCOL HONEYPOTS  ·  AUTOMATION
+    </text>
+  </g>
+</svg>

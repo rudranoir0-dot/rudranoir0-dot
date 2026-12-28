@@ -3,12 +3,28 @@
   "owner": "rudranoir0-dot",
   "projects": [
     {
+      "name": "Cybersecurity Portfolio",
+      "repository": "https://github.com/rudranoir0-dot/CYBERSECURITY-PORTFOLIO",
+      "district": "Security",
+      "level": 5,
+      "status": "completed",
+      "description": "5-project defensive SOC engineering suite: brute-force detection, phishing email forensics, pure-Python PCAP analyzer, VirusTotal v3 scanner, and 7-protocol Resonance Honeypot."
+    },
+    {
       "name": "EchoSec: Resonance Protocol",
       "repository": "https://github.com/rudranoir0-dot/echosec-resonance-protocol",
       "district": "Security",
       "level": 3,
       "status": "in-progress",
       "description": "Browser-based cybersecurity incident-response game; README reports playable prototype build 0.3.0."
+    },
+    {
+      "name": "DIABLO: Windows AI Operator",
+      "repository": "https://github.com/rudranoir0-dot/DIABLO-Windows-AI-Operator",
+      "district": "AI",
+      "level": 2,
+      "status": "in-progress",
+      "description": "Python-powered AI desktop operator for Windows system intelligence, file audits, and controlled multi-step workflows."
     },
     {
       "name": "CyberShield Password Toolkit",
