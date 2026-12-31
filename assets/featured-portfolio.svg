@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" aria-label="Featured Project: CYBERSECURITY-PORTFOLIO 5-Project SOC Suite">
+  <defs>
+    <linearGradient id="heroFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6C27A"/>
+      <stop offset="48%" stop-color="#B8873D"/>
+      <stop offset="100%" stop-color="#6B4FD8"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6C27A"/>
+      <stop offset="100%" stop-color="#F6DA99"/>
+    </linearGradient>
+    <clipPath id="termType"><rect class="typeClip" x="62" y="176" width="510" height="26"/></clipPath>
+  </defs>
+
+  <style>
+    @keyframes typeLoop {
+      0% { width: 0px; }
+      38%, 85% { width: 510px; }
+      95%, 100% { width: 0px; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes modGlow {
+      0%, 75%, 100% { opacity: 0.62; }
+      15%, 30% { opacity: 1; }
+    }
+    .typeClip { animation: typeLoop 7s steps(48) -3.2s infinite; }
+    .cursor { animation: cursorBlink 0.9s steps(1) infinite; }
+    .modPulse { animation: modGlow 7s ease-in-out infinite; }
+  </style>
+
+  <!-- Vibrant WuWa Gold-to-Havoc Outer Frame -->
+  <rect width="960" height="296" rx="16" fill="url(#heroFrame)"/>
+  <!-- Inner Dark Glass Showcase Panel -->
+  <rect x="16" y="16" width="928" height="264" rx="12" fill="#0B101D"/>
+  <rect x="16" y="16" width="928" height="264" rx="12" fill="none" stroke="#FFF0C2" stroke-opacity="0.22"/>
+
+  <!-- Top Pill Tag -->
+  <rect x="48" y="38" width="332" height="24" rx="12" fill="#151D33" stroke="#E6C27A" stroke-opacity="0.45"/>
+  <circle cx="62" cy="50" r="3.5" fill="#E6C27A"/>
+  <text x="73" y="53.5" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1.1" fill="#FFF0C2">FLAGSHIP SUITE · 5 END-TO-END SOC PROJECTS</text>
+
+  <!-- Crisp Hero Headline & Subline -->
+  <text x="48" y="106" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="27" font-weight="800" fill="#F4F7FF">Defensive SOC Engineering Suite</text>
+  <text x="48" y="136" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="19.5" font-weight="700" fill="#4DE8F4">mapped to MITRE ATT&amp;CK &amp; RFC-5737 labs.</text>
+  <text x="48" y="160" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="13" fill="#9FB3CC">Identity logs, phishing forensics, pure-Python PCAP, VirusTotal v3 &amp; 7-protocol deception.</text>
+
+  <!-- Animated Live Terminal Strip -->
+  <rect x="48" y="176" width="548" height="32" rx="8" fill="#0F172A" stroke="#1E2942"/>
+  <g clip-path="url(#termType)">
+    <text x="62" y="196" font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#5CE6B0">$ pytest -q  <tspan fill="#F4F7FF">// 5 SOC modules verified · PDF &amp; MD incident reports</tspan></text>
+  </g>
+  <rect class="cursor" x="576" y="185" width="7" height="14" rx="1" fill="#E6C27A"/>
+
+  <!-- Module Pills Strip -->
+  <g class="modPulse" style="animation-delay:0.0s"><rect x="48" y="226" width="108" height="24" rx="6" fill="#121B31" stroke="#E6C27A" stroke-opacity="0.4"/><text x="102" y="241.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#FFF0C2">01 Brute-Force</text></g><g class="modPulse" style="animation-delay:1.4s"><rect x="164" y="226" width="104" height="24" rx="6" fill="#121B31" stroke="#E6C27A" stroke-opacity="0.4"/><text x="216" y="241.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#FFF0C2">02 PhishTriage</text></g><g class="modPulse" style="animation-delay:2.8s"><rect x="276" y="226" width="104" height="24" rx="6" fill="#121B31" stroke="#E6C27A" stroke-opacity="0.4"/><text x="328" y="241.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#FFF0C2">03 PacketScope</text></g><g class="modPulse" style="animation-delay:4.2s"><rect x="388" y="226" width="104" height="24" rx="6" fill="#121B31" stroke="#E6C27A" stroke-opacity="0.4"/><text x="440" y="241.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#FFF0C2">04 VT-Triage</text></g><g class="modPulse" style="animation-delay:5.6s"><rect x="500" y="226" width="104" height="24" rx="6" fill="#121B31" stroke="#E6C27A" stroke-opacity="0.4"/><text x="552" y="241.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" fill="#FFF0C2">05 Honeypot</text></g>
+
+  <!-- Vertical Divider -->
+  <line x1="624" y1="40" x2="624" y2="256" stroke="#1E2942" stroke-width="1.2"/>
+
+  <!-- Right Stack & CTA Column -->
+  <text x="648" y="76" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="1.2" fill="#9FB3CC">BUILT WITH</text>
+  <rect x="648" y="92" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="662" cy="105" r="3.5" fill="#3572A5"/><text x="673" y="108.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">Python</text><rect x="784" y="92" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="798" cy="105" r="3.5" fill="#5CE6B0"/><text x="809" y="108.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">FastAPI</text><rect x="648" y="126" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="662" cy="139" r="3.5" fill="#FF4B4B"/><text x="673" y="142.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">Streamlit</text><rect x="784" y="126" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="798" cy="139" r="3.5" fill="#4DE8F4"/><text x="809" y="142.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">Docker</text><rect x="648" y="160" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="662" cy="173" r="3.5" fill="#F1E05A"/><text x="673" y="176.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">JavaScript</text><rect x="784" y="160" width="126" height="26" rx="7" fill="#11192E" stroke="#1E2942" stroke-width="1"/><circle cx="798" cy="173" r="3.5" fill="#9D7BFF"/><text x="809" y="176.5" font-family="Segoe UI,Inter,sans-serif" font-size="11.5" font-weight="600" fill="#F4F7FF">Pytest</text>
+
+  <!-- CTA Button -->
+  <rect x="648" y="204" width="262" height="38" rx="9" fill="url(#ctaGrad)"/>
+  <text x="779" y="227.5" text-anchor="middle" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="13.5" font-weight="800" fill="#0B101D">Explore Portfolio  ↗</text>
+
+  <text x="648" y="261" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#6B7E9B">✦ CYBERSECURITY-PORTFOLIO · Updated Dec 28, 2026</text>
+</svg>
