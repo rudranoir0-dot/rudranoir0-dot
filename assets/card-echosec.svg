@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="246" viewBox="0 0 470 246" role="img" aria-label="EchoSec: Resonance Protocol animated card">
+  <defs>
+    <linearGradient id="echoBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A2ED4"/>
+      <stop offset="55%" stop-color="#281872"/>
+      <stop offset="100%" stop-color="#130D36"/>
+    </linearGradient>
+    <radialGradient id="echoHalo" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#4DE8F4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#130D36" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes pulseBar {
+      0%, 100% { transform: scaleY(0.42); }
+      50% { transform: scaleY(1.18); }
+    }
+    .waveBar { transform-box: fill-box; transform-origin: center; animation: pulseBar 1.4s ease-in-out infinite; }
+  </style>
+
+  <rect width="470" height="246" rx="14" fill="url(#echoBg)" stroke="#9D7BFF" stroke-opacity="0.55" stroke-width="1.2"/>
+  <rect width="470" height="246" rx="14" fill="url(#echoHalo)"/>
+
+  <rect x="24" y="20" width="174" height="22" rx="11" fill="#0B101D" fill-opacity="0.55" stroke="#E6C27A" stroke-opacity="0.45"/>
+  <text x="111" y="34.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" letter-spacing="1" fill="#FFF0C2">INTERACTIVE IR SIM</text>
+
+  <text x="24" y="72" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="22" font-weight="800" fill="#F4F7FF">Investigate incidents</text>
+  <text x="24" y="98" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="22" font-weight="800" fill="#F4F7FF">before attackers pivot.</text>
+  <text x="24" y="122" font-family="Segoe UI,Inter,sans-serif" font-size="12.5" fill="#DDD6FE">
+    Live browser cyber-terminal, forensics &amp; containment missions.
+  </text>
+
+  <!-- Animated Resonance Waveform -->
+  <line x1="24" y1="182" x2="446" y2="182" stroke="#4DE8F4" stroke-opacity="0.25" stroke-width="1"/>
+  <rect class="waveBar" style="animation-duration:1.1s;animation-delay:-0.0s" x="28.0" y="165" width="8" height="35" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-0.08s" x="40.4" y="160" width="8" height="44" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-0.16s" x="52.8" y="158" width="8" height="49" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-0.24s" x="65.2" y="158" width="8" height="48" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-0.32s" x="77.6" y="162" width="8" height="41" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-0.4s" x="90.0" y="167" width="8" height="30" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-0.48s" x="102.4" y="174" width="8" height="16" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-0.56s" x="114.8" y="168" width="8" height="29" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-0.64s" x="127.2" y="162" width="8" height="40" rx="4" fill="#E6C27A" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-0.72s" x="139.6" y="158" width="8" height="48" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-0.8s" x="152.0" y="158" width="8" height="49" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-0.88s" x="164.4" y="160" width="8" height="45" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-0.96s" x="176.8" y="164" width="8" height="36" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-1.04s" x="189.2" y="171" width="8" height="23" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-1.12s" x="201.6" y="171" width="8" height="22" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-1.2s" x="214.0" y="165" width="8" height="35" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-1.28s" x="226.4" y="160" width="8" height="45" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-1.36s" x="238.8" y="158" width="8" height="49" rx="4" fill="#E6C27A" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-0.04s" x="251.2" y="158" width="8" height="48" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-0.12s" x="263.6" y="162" width="8" height="41" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-0.2s" x="276.0" y="167" width="8" height="30" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-0.28s" x="288.4" y="174" width="8" height="16" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-0.36s" x="300.8" y="168" width="8" height="29" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-0.44s" x="313.2" y="162" width="8" height="41" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-0.52s" x="325.6" y="158" width="8" height="48" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-0.6s" x="338.0" y="158" width="8" height="49" rx="4" fill="#E6C27A" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-0.68s" x="350.4" y="160" width="8" height="45" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-0.76s" x="362.8" y="165" width="8" height="35" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-0.84s" x="375.2" y="171" width="8" height="22" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:2.06s;animation-delay:-0.92s" x="387.6" y="171" width="8" height="23" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.1s;animation-delay:-1.0s" x="400.0" y="164" width="8" height="36" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.34s;animation-delay:-1.08s" x="412.4" y="160" width="8" height="45" rx="4" fill="#C4B5FD" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.58s;animation-delay:-1.16s" x="424.8" y="158" width="8" height="49" rx="4" fill="#4DE8F4" opacity="0.92"/><rect class="waveBar" style="animation-duration:1.82s;animation-delay:-1.24s" x="437.2" y="158" width="8" height="48" rx="4" fill="#C4B5FD" opacity="0.92"/>
+
+  <text x="24" y="229" font-family="ui-monospace,Consolas,monospace" font-size="10" fill="#E9D5FF">JavaScript · HTML · CSS</text>
+  <text x="446" y="229" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" fill="#4DE8F4">PLAY LIVE DEMO ↗</text>
+</svg>
