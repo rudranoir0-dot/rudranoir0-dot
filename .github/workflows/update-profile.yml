@@ -44,4 +44,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/tiny-room.svg assets/about-stats.svg assets/featured-portfolio.svg assets/card-echosec.svg assets/card-diablo.svg assets/card-password.svg assets/card-cyberportal.svg assets/activity.svg
           git commit -m "chore: refresh live profile assets"
+          git pull --rebase origin main
           git push

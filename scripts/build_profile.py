@@ -1477,7 +1477,7 @@ def build_all(snapshot_path: Path | None = None, skip_network: bool = False) -> 
 
     written: list[Path] = []
     for path, content in outputs.items():
-        path.write_text(content, encoding="utf-8")
+        path.write_text(content, encoding="utf-8", newline="\n")
         written.append(path)
     return written
 
