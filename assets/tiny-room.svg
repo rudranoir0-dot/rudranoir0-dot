@@ -290,9 +290,9 @@
 
   <!-- Live Weather Pill (Top Right) -->
   <g>
-    <rect x="687" y="20" width="247" height="24" rx="12" fill="#0B101D" stroke="#E6C27A" stroke-opacity="0.45"/>
-    <circle cx="700" cy="32" r="3.5" fill="#5CE6B0"/>
-    <text x="711" y="35.5" font-family="ui-monospace,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#FFF0C2">VADODARA, INDIA · 25°C · CLEAR SKY</text>
+    <rect x="668" y="20" width="266" height="24" rx="12" fill="#0B101D" stroke="#E6C27A" stroke-opacity="0.45"/>
+    <circle cx="681" cy="32" r="3.5" fill="#5CE6B0"/>
+    <text x="692" y="35.5" font-family="ui-monospace,Consolas,monospace" font-size="9.5" letter-spacing="0.8" fill="#FFF0C2">VADODARA, INDIA · 21°C · MAINLY CLEAR</text>
   </g>
 
   <!-- Bottom Telemetry Strip -->
