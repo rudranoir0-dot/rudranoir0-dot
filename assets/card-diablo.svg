@@ -39,6 +39,6 @@
   <!-- Tile 3: Synced Push Date -->
   <rect x="20" y="164" width="430" height="62" rx="10" fill="#0B101D" stroke="#232E4A"/>
   <circle cx="40" cy="187" r="5" fill="#9D7BFF"/>
-  <text x="56" y="191" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#F4F7FF">Last Push · Dec 30, 2026</text>
+  <text x="56" y="191" font-family="Segoe UI,Inter,system-ui,sans-serif" font-size="15.5" font-weight="800" fill="#F4F7FF">Last Push · Jan 01, 2027</text>
   <text x="56" y="211" font-family="ui-monospace,Consolas,monospace" font-size="10.5" fill="#9FB3CC">Controlled file audits, search &amp; multi-step ops</text>
 </svg>
